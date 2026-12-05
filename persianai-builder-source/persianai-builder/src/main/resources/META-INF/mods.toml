@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="paibuilder"
+version="1.0.0"
+displayName="PersianAI Builder"
+authors="OriMind"
+description='''
+Persian AI Builder for Minecraft. Build structures from Persian chat commands.
+'''
+
+[[dependencies.paibuilder]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.paibuilder]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
